@@ -6,7 +6,8 @@ addBtn.addEventListener('click', addCharacter)
 removeBtn.addEventListener('click', removeCharacter)
 
 async function addCharacter() {
-  const res  = await fetch('https://pokeapi.co/api/v2/pokemon/1')
+  const randomId = Math.floor(Math.random() * 151) + 1  // สุ่ม 1-151
+  const res  = await fetch(`https://pokeapi.co/api/v2/pokemon/${randomId}`)
   const data = await res.json()
 
   const card = document.createElement('div')
