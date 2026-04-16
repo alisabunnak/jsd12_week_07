@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Click Counter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <p class="label">Count on Click</p>
+      <div id="count">0</div>
+      <button class="btn-click" onclick="handleClick()">👆 Click Me!</button>
+      <button class="btn-reset" onclick="resetCount()">Reset</button>
+    </div>
+
+    <script>
+      let count = 0;
+
+      function handleClick() {
+        count++;
+        document.getElementById("count").textContent = count;
+      }
+
+      function resetCount() {
+        count = 0;
+        document.getElementById("count").textContent = 0;
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+#grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.card {
+  padding: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+  width: 150px;
+}
