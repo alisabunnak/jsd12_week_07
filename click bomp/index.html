@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matcha Bomb</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=DM+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="toast" id="toast"></div>
+
+      <div class="score-wrap">
+        <div class="title">抹茶クリッカー</div>
+        <div class="score" id="scoreDisplay">0</div>
+        <div class="score-label">คลิก</div>
+      </div>
+
+      <div class="bowl-area" id="bowlArea">
+        <div class="ripple-ring" id="rippleRing"></div>
+        <button class="bowl-btn" id="bowlBtn">
+          <svg class="bowl-svg" viewBox="0 0 180 180"></svg>
+        </button>
+      </div>
+
+      <div class="milestones">
+        <div class="milestone" id="m100">
+          <div class="milestone-icon">🍵</div>
+          <div class="milestoneinfo">
+            <div class="milestone-name">Hot Green Tea</div>
+            <div class="milestone-req">100 clicks</div>
+            <div class="milestone-progress">
+              <div class="milestone-bar" id="bar100"></div>
+            </div>
+            <div class="milestone-badge" id="badge100">0/100</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

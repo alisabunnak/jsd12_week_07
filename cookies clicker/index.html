@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🍪 Magic Cookie Clicker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Floating particles background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <h1 class="logo">✨ Magic Cookie ✨</h1>
+      <div class="cps-bar">
+        <span id="cps-display">0 คุกกี้/วิ</span>
+      </div>
+    </header>
+
+    <main class="game-layout">
+      <!-- LEFT: Stats panel -->
+      <aside class="panel stats-panel">
+        <h2 class="panel-title">📜 บัญชีคุกกี้</h2>
+        <div class="stat-block">
+          <div class="stat-number" id="cookie-count">0</div>
+          <div class="stat-label">คุกกี้ทั้งหมด</div>
+        </div>
+        <div class="stat-block secondary">
+          <div class="stat-number small" id="total-baked">0</div>
+          <div class="stat-label">อบไปแล้วตลอดกาล</div>
+        </div>
+
+        <!-- Milestones -->
+        <div class="milestones-section">
+          <h3 class="section-subtitle">🏆 เป้าหมาย</h3>
+          <div id="milestones-list" class="milestones-list"></div>
+        </div>
+      </aside>
+
+      <!-- CENTER: Cookie -->
+      <section class="center-panel">
+        <div class="cookie-wrapper">
+          <div class="cookie-glow"></div>
+          <button class="cookie-btn" id="cookie-btn" title="คลิกเพื่ออบคุกกี้!">
+            🍪
+          </button>
+          <div class="click-power-label">
+            +<span id="click-power">1</span> ต่อคลิก
+          </div>
+        </div>
+
+        <!-- Click popups container -->
+        <div id="popups-container"></div>
+      </section>
+
+      <!-- RIGHT: Shop panel -->
+      <aside class="panel shop-panel">
+        <h2 class="panel-title">🏪 ร้านเวทมนตร์</h2>
+        <div class="shop-items" id="shop-items"></div>
+
+        <!-- Upgrades -->
+        <h2 class="panel-title upgrades-title">⚗️ อัพเกรด</h2>
+        <div class="upgrades-list" id="upgrades-list"></div>
+      </aside>
+    </main>
+
+    <!-- Toast notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
