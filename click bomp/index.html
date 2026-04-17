@@ -12,8 +12,16 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <div id="yt-player"></div>
+
     <div id="app">
       <div class="toast" id="toast"></div>
+
+      <button class="music-btn" id="musicBtn" title="เปิด/ปิดเพลง">
+        <span id="musicIcon">♪</span>
+      </button>
+
+      <button class="reset-btn" id="resetBtn" title="รีเซ็ต">↺</button>
 
       <div class="score-wrap">
         <div class="title">抹茶クリッカー</div>
@@ -40,9 +48,34 @@
             <div class="milestone-badge" id="badge100">0/100</div>
           </div>
         </div>
+
+        <div class="milestone" id="m300">
+          <div class="milestone-icon">🧊🍵</div>
+          <div class="milestoneinfo">
+            <div class="milestone-name">Iced Green Tea</div>
+            <div class="milestone-req">300 clicks</div>
+            <div class="milestone-progress">
+              <div class="milestone-bar" id="bar300"></div>
+            </div>
+            <div class="milestone-badge" id="badge300">0/300</div>
+          </div>
+        </div>
+
+        <div class="milestone" id="m500">
+          <div class="milestone-icon">🍰🍵</div>
+          <div class="milestoneinfo">
+            <div class="milestone-name">Matcha Cake</div>
+            <div class="milestone-req">500 clicks</div>
+            <div class="milestone-progress">
+              <div class="milestone-bar" id="bar500"></div>
+            </div>
+            <div class="milestone-badge" id="badge500">0/500</div>
+          </div>
+        </div>
       </div>
     </div>
 
+    <script src="https://www.youtube.com/iframe_api"></script>
     <script src="script.js"></script>
   </body>
 </html>
